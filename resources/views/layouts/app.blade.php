@@ -38,13 +38,20 @@ License: https://keenthemes.com/metronic/tailwind/docs/getting-started/license
     <link href="assets/media/app/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png" />
     <link href="assets/media/app/favicon-16x16.png" rel="icon" sizes="16x16" type="image/png" />
     <link href="assets/media/app/favicon.ico" rel="shortcut icon" />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
     <link href="assets/vendors/apexcharts/apexcharts.css" rel="stylesheet" />
     <link href="assets/vendors/keenicons/styles.bundle.css" rel="stylesheet" />
-    <link href="assets/css/styles.css" rel="stylesheet" />
+    <link href="assets/css/styles.css?v={{ time() }}" rel="stylesheet" />
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
     <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
     <script src="https://cdn.datatables.net/1.13.8/js/jquery.dataTables.min.js"></script>
+    <style>
+        html, body, * {
+            font-family: 'Poppins', sans-serif !important;
+            font-weight: 400;
+        }
+    </style>
+    @yield('style')
 </head>
 
 <body

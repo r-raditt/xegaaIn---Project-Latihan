@@ -2,9 +2,9 @@
 @section('content')
     <div class="kt-card kt-card-grid min-w-full">
         <div class="kt-card-header flex-wrap gap-2">
-            <h3 class="kt-card-title text-sm">
-                Showing 10 of 49,053 users
-            </h3>
+            <h1 class="kt-card-title text-lg">
+                <strong>Master data user</strong>
+            </h1>
             <div class="flex flex-wrap gap-2 lg:gap-5">
                 <div class="flex">
                     <label class="kt-input">
